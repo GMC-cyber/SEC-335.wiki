@@ -1,0 +1,1 @@
+The labs have been overall good. I've been having a few performance issues with me. The virtual machines, and every once in a while, I'll get an error in pve that says that the server might be down. I think it's just that my connection is timing out. Because I reload the page and then I can log right back in
