@@ -1,0 +1,3 @@
+-A run all 
+-sV try to find version 
+-p port flag can be list or range or jest 1. 22 or 22,80,443 or 1-1000
